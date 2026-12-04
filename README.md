@@ -18,11 +18,11 @@ The first step is a free 20-minute conversation about one repetitive workflow. W
 
 [Visit the service page →](https://goliath75-code.github.io/ai-workflow-automation/ai-automation.html)
 
-
 ## See how an engagement could work
 
 These are illustrative examples, not client case studies or claims of completed deployments.
 
+- [Try the lead follow-up demo](https://goliath75-code.github.io/ai-workflow-automation/lead-workflow-demo.html): a browser-only, rules-based simulation with human review.
 - [View a sample workflow audit](https://goliath75-code.github.io/ai-workflow-automation/workflow-audit-sample.html): a lead follow-up process, bottlenecks, and recommendations.
 - [Explore an example engagement](https://goliath75-code.github.io/ai-workflow-automation/example-engagement.html): how a focused project can move from discovery to handoff.
 
