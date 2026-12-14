@@ -8,6 +8,7 @@
   <style>
     :root{--ink:#101925;--muted:#5e6978;--line:#dce3e8;--paper:#f6f8fa;--white:#fff;--blue:#1678d3;--deep:#0c263d;--mint:#d9f6ec;--warm:#fff3d4}
     *{box-sizing:border-box} body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:1110px;margin:auto;padding:26px 28px 84px}nav{display:flex;justify-content:space-between;align-items:center;font-weight:760}.tag{font-size:.75rem;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:var(--blue)}.hero{padding:92px 0 56px;max-width:870px}h1{font-size:clamp(3.1rem,8vw,6.1rem);line-height:.96;letter-spacing:-.07em;margin:12px 0 20px}h2{font-size:clamp(1.8rem,3.8vw,2.55rem);line-height:1.08;letter-spacing:-.045em;margin:9px 0 14px}h3{margin:0 0 8px;font-size:1.18rem}p{color:var(--muted);font-size:1.08rem}.cta{display:inline-block;padding:14px 21px;border-radius:11px;background:var(--blue);color:#fff;text-decoration:none;font-weight:760;box-shadow:0 10px 22px #1678d333}.textlink{color:var(--blue);font-weight:700;text-decoration:none}.fine{font-size:.92rem;margin-top:13px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:var(--white);border:1px solid var(--line);border-radius:19px;padding:28px}.number{font-size:.8rem;font-weight:850;color:var(--blue);margin-bottom:18px}.flow{margin:64px 0;padding:42px;border-radius:24px;background:var(--deep);color:white}.flow p{color:#c9d6e3}.flow-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:11px;align-items:stretch;margin-top:24px}.flow-step{padding:18px;background:#173b58;border:1px solid #315675;border-radius:14px;font-size:.95rem}.arrow{display:flex;align-items:center;justify-content:center;color:#a8cef2;font-size:1.4rem}.packages{margin-top:62px}.packages .card:first-child{border-top:4px solid #7a9bb8}.packages .card:nth-child(2){border-top:4px solid var(--blue)}.packages .card:nth-child(3){border-top:4px solid #48a987}.price{font-size:2.1rem;font-weight:850;letter-spacing:-.06em;margin:10px 0;color:var(--ink)}ul{padding-left:19px;color:var(--muted)}li{margin:8px 0}.callout{margin-top:20px;background:var(--mint);border:1px solid #bdebdc}.byc{margin-top:42px;scroll-margin-top:24px}.byc__inner{max-width:720px;margin:0 auto;background:var(--white);border:1px solid var(--line);border-radius:19px;padding:32px 28px}.byc__eyebrow{margin:0 0 8px;font-size:.8rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--blue)}.byc h2{margin:0 0 12px}.byc p{margin:0 0 16px}.byc ol{list-style:none;counter-reset:byc;margin:0 0 20px;padding:0;display:grid;gap:10px}.byc li{counter-increment:byc;display:flex;gap:12px;align-items:flex-start;color:var(--muted)}.byc li::before{content:counter(byc);flex:0 0 28px;height:28px;border-radius:50%;background:var(--blue);color:#fff;font-weight:800;font-size:.9rem;display:grid;place-items:center}.byc li strong{color:var(--ink)}.byc__note{margin:0;padding-top:16px;border-top:1px solid var(--line);font-size:.95rem}.process{margin-top:64px}.process .card{min-height:196px}.faq{margin-top:64px}.faq .card{min-height:165px}.disclosure{margin-top:60px;padding-top:18px;border-top:1px solid var(--line);font-size:.88rem;color:var(--muted)}footer{margin-top:35px;color:var(--muted);font-size:.9rem}@media(max-width:760px){main{padding:20px 20px 58px}.hero{padding:68px 0 42px}.grid,.flow-grid{grid-template-columns:1fr}.flow{padding:28px}.byc__inner{padding:24px 20px}.arrow{transform:rotate(90deg);min-height:16px}.flow-step{text-align:center}}
+    .after-hours-demo{margin:64px 0;scroll-margin-top:24px}
   </style>
 </head>
 <body><main>
@@ -18,6 +19,7 @@
     <p>I help dealerships and growing businesses remove repetitive work from lead follow-up, reporting, documents, and internal operations—using practical AI and automation that your team can actually run.</p>
     <a class="cta" href="https://calendly.com/goliath75/30min">Book a free 20-minute call</a>
     <p><a class="textlink" href="lead-workflow-demo.html">Try the lead follow-up demo</a> — an interactive, browser-only example using simple rules and human review.</p>
+    <p><a class="textlink" href="#after-hours-make-demo">See the after-hours Make walkthrough</a></p>
     <p class="fine">If your team retypes leads into the CRM, chases follow-ups by memory, or rebuilds the same spreadsheet every week, I can help take some of that off their plate.</p>
   </section>
 
@@ -56,6 +58,26 @@
     <div class="flow-grid"><div class="flow-step"><strong>Web lead</strong><br>Inquiry arrives</div><div class="arrow">→</div><div class="flow-step"><strong>CRM record</strong><br>Lead is checked and routed</div><div class="arrow">→</div><div class="flow-step"><strong>AI draft + task</strong><br>Contextual follow-up is prepared for review or approved sending</div></div>
   </section>
 
+  <section id="after-hours-make-demo" class="after-hours-demo" aria-labelledby="after-hours-title">
+    <span class="tag">Make workflow walkthrough</span>
+    <h2 id="after-hours-title">After-hours service requests</h2>
+    <p>When a request comes in after closing, Make assigns it to the next staffed shift and sets a 10 a.m. Central follow-up deadline. At the deadline, Make checks whether contact or a prior reminder has been logged. If both are absent, it previews a reminder with a link to the request.</p>
+    <div class="grid">
+      <article class="card">
+        <h3>Friday night to Monday</h3>
+        <p>A Friday, Dec. 18 request at 7:20 p.m. goes to the advisor covering Monday’s 8 a.m. opening shift. At 10 a.m. on Dec. 21, Make previews one reminder because contact is still pending.</p>
+      </article>
+      <article class="card">
+        <h3>Christmas and the weekend</h3>
+        <p>Both holiday tests move to Monday, Dec. 28. The Christmas Eve request waits at 9:59 a.m. The separate Christmas Day request gets a reminder preview at its 10 a.m. deadline.</p>
+      </article>
+      <article class="card">
+        <h3>When the reminder is skipped</h3>
+        <p>At 10:05 a.m., replaying the Christmas Day request with a reminder already logged produces no second preview. A separate test with customer contact already logged also skips the reminder.</p>
+      </article>
+    </div>
+    <p class="fine">All five test cases passed in Make using a fictional service queue. Reminder previews stayed inside the demo.</p>
+  </section>
   <section class="packages">
     <span class="tag">A clear way to start</span><h2>Start small, then build only what is worth building.</h2>
     <div class="grid">
